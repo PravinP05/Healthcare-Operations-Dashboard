@@ -1,0 +1,64 @@
+Healthcare Operations Dashboard
+
+Project Overview
+
+This project focuses on monitoring healthcare operational performance using Excel Dashboard, Pivot Tables, VBA Automation, and Power BI.
+
+Tools Used
+
+* Microsoft Excel
+* Pivot Tables
+* Pivot Charts
+* VBA Automation
+* Power BI
+* Power Query
+* DAX
+
+Key Performance Indicators (KPIs)
+
+* Total Cases Processed
+* Average Productivity %
+* Audit Coverage %
+* Audit Score %
+* Error Count
+* Team Performance Analysis
+
+Features
+
+Excel Dashboard
+
+* Interactive KPI Cards
+* Pivot Table Analysis
+* Dynamic Charts
+* Slicers for Filtering
+* Automated Refresh Button using VBA
+
+Analytics
+
+* Monthly Productivity Trend
+* Team-wise Performance
+* Error Trend Analysis
+* Audit Coverage Monitoring
+
+Dataset
+
+The dataset contains healthcare operational records including:
+
+* Date
+* Team
+* Agent
+* Cases Processed
+* Productivity %
+* Audited Cases
+* Audit Score %
+* Error Count
+
+Business Impact
+
+This dashboard helps management monitor productivity, quality, audit performance, and operational efficiency through automated reporting and visualization.
+
+Author
+PRAVIN P
+Data Anlysis/HR Data Analysis/MIS Executive
+Pravin Palanisamy
+HR Data Analyst | MIS Executive | Power BI Developer
